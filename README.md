@@ -1,5 +1,3 @@
-# 💫 About Me:
-Hi there 👋 I'm Wayne<br><br>I am a passionate software developer who specializes in web applications using Python Django.
 
 <!-- <br><br>👯 Open  to collaborating on projects<br>🌱 The only way to grow is to keep on learning<br>⚡ Backend Developer<br> -->
 
@@ -25,3 +23,20 @@ Hi there 👋 I'm Wayne<br><br>I am a passionate software developer who speciali
 --- -->
 <!-- [![](https://visitcount.itsvg.in/api?id=WayneMusungu&icon=7&color=6)](https://visitcount.itsvg.in)
  -->
+
+
+
+
+ # Hi, I'm Wayne 👋
+
+Senior backend engineer building Python and Django systems for regulated, data-heavy domains.
+
+**What I've built**
+
+- **Healthcare:** backend architecture for a multi-tenant, HIPAA-compliant clinical documentation platform. Form-generation pipelines, audit-safe compliance records and PostgreSQL data modelling.
+- **Payments:** led a team of six engineers building a payment disbursement platform integrated with East African mobile-money providers. Bulk upload and validation pipelines, maker-checker approvals, and Celery-based reconciliation and retries.
+
+**Stack**
+
+Python · Django · Django REST Framework · PostgreSQL · Redis · Celery · Docker · Kubernetes · GitHub Actions · Linux
+
